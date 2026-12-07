@@ -26,4 +26,4 @@
 Get the latest version of the tool and start analyzing token distributions immediately:
 
 👉 **[Download from Releases](../../releases)**
-                     
+                      
